@@ -49,3 +49,6 @@ logs/
 
 # OS
 Thumbs.db
+
+# Project: registro interno de sessões (não versionar)
+Atualizações/
