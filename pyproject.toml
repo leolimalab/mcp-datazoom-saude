@@ -44,9 +44,9 @@ dev = [
 mcp-datazoom-saude = "mcp_datazoom_saude.server:main"
 
 [project.urls]
-Homepage = "https://github.com/leonardolima/mcp-datazoom-saude"
-Repository = "https://github.com/leonardolima/mcp-datazoom-saude"
-Issues = "https://github.com/leonardolima/mcp-datazoom-saude/issues"
+Homepage = "https://github.com/leolimalab/mcp-datazoom-saude"
+Repository = "https://github.com/leolimalab/mcp-datazoom-saude"
+Issues = "https://github.com/leolimalab/mcp-datazoom-saude/issues"
 
 [build-system]
 requires = ["hatchling"]
