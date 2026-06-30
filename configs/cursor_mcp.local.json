@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "datazoom-saude": {
+      "command": "uv",
+      "args": ["run", "--directory", "/Users/leonardolima/Projetos/10. MCP-datazoom", "mcp-datazoom-saude"]
+    }
+  }
+}

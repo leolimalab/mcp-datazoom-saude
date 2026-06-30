@@ -1,0 +1,3 @@
+[mcp_servers.datazoom-saude]
+command = "uvx"
+args = ["mcp-datazoom-saude"]

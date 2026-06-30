@@ -1,0 +1,9 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "datazoom-saude": {
+      "type": "local",
+      "command": ["uv", "run", "--directory", "/Users/leonardolima/Projetos/10. MCP-datazoom", "mcp-datazoom-saude"]
+    }
+  }
+}

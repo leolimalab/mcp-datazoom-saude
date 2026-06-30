@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "datazoom-saude": {
+      "command": "uvx",
+      "args": ["mcp-datazoom-saude"]
+    }
+  }
+}
